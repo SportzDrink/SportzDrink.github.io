@@ -12,7 +12,7 @@
 <body>
   <header class="site-header">
     <nav class="navbar" aria-label="Main navigation">
-      <a class="brand" href="index.html">Shivansh Negi</a>
+      <a class="brand" href="index.html"><img src="images/club-logo.png" alt="" />Shivansh Negi</a>
       <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="navLinks">
         <span></span>
         <span></span>
@@ -32,7 +32,10 @@
   <main>
     <section class="page-intro">
       <p class="eyebrow">Video & Photo Galleries</p>
-      <h1>Selected work, class projects, planning materials, and visual experiments.</h1>
+      <h1 class="underlined-title gallery-title">
+        <span>Past Videos, Scripts,</span>
+        <span>and Storyboards</span>
+      </h1>
     </section>
 
     <section class="gallery-section content-section">
@@ -75,19 +78,23 @@
             <h3>Music Video</h3>
             <p>Storyboard pages for the music video concept, including scene setup, action beats, and camera direction.</p>
           </div>
-          <div class="storyboard-grid">
-            <figure class="storyboard-card">
-              <img src="images/storyboard-music-video-1.jpeg" alt="Music Video storyboard page 1" />
-              <figcaption>Music Video - Page 1</figcaption>
-            </figure>
-            <figure class="storyboard-card">
-              <img src="images/storyboard-music-video-2.jpeg" alt="Music Video storyboard page 2" />
-              <figcaption>Music Video - Page 2</figcaption>
-            </figure>
-            <figure class="storyboard-card">
-              <img src="images/storyboard-music-video-3.jpeg" alt="Music Video storyboard page 3" />
-              <figcaption>Music Video - Page 3</figcaption>
-            </figure>
+          <div class="storyboard-viewer" data-storyboard-viewer>
+            <div class="storyboard-stage">
+              <button class="viewer-control prev" type="button" aria-label="Previous Music Video storyboard page">Previous</button>
+              <div class="storyboard-open-link">
+                <img class="storyboard-viewer-image" src="images/storyboard-music-video-1.jpeg" alt="Music Video storyboard page 1" />
+              </div>
+              <button class="viewer-control next" type="button" aria-label="Next Music Video storyboard page">Next</button>
+            </div>
+            <div class="storyboard-toolbar">
+              <p class="storyboard-caption">Music Video - Page 1</p>
+              <p class="storyboard-count">1 / 3</p>
+            </div>
+            <div class="storyboard-pages">
+              <button class="active" type="button" data-src="images/storyboard-music-video-1.jpeg" data-caption="Music Video - Page 1" data-alt="Music Video storyboard page 1">Page 1</button>
+              <button type="button" data-src="images/storyboard-music-video-2.jpeg" data-caption="Music Video - Page 2" data-alt="Music Video storyboard page 2">Page 2</button>
+              <button type="button" data-src="images/storyboard-music-video-3.jpeg" data-caption="Music Video - Page 3" data-alt="Music Video storyboard page 3">Page 3</button>
+            </div>
           </div>
         </article>
 
@@ -96,15 +103,43 @@
             <h3>Cash Club</h3>
             <p>Storyboard pages for Cash Club, organized around host segments, contestant introductions, flashbacks, and final reactions.</p>
           </div>
-          <div class="storyboard-grid two">
-            <figure class="storyboard-card">
-              <img src="images/storyboard-cash-club-1.jpeg" alt="Cash Club storyboard page 1" />
-              <figcaption>Cash Club - Page 1</figcaption>
-            </figure>
-            <figure class="storyboard-card">
-              <img src="images/storyboard-cash-club-2.jpeg" alt="Cash Club storyboard page 2" />
-              <figcaption>Cash Club - Page 2</figcaption>
-            </figure>
+          <div class="storyboard-viewer" data-storyboard-viewer>
+            <div class="storyboard-stage">
+              <button class="viewer-control prev" type="button" aria-label="Previous Cash Club storyboard page">Previous</button>
+              <div class="storyboard-open-link">
+                <img class="storyboard-viewer-image" src="images/storyboard-cash-club-1.jpeg" alt="Cash Club storyboard page 1" />
+              </div>
+              <button class="viewer-control next" type="button" aria-label="Next Cash Club storyboard page">Next</button>
+            </div>
+            <div class="storyboard-toolbar">
+              <p class="storyboard-caption">Cash Club - Page 1</p>
+              <p class="storyboard-count">1 / 2</p>
+            </div>
+            <div class="storyboard-pages">
+              <button class="active" type="button" data-src="images/storyboard-cash-club-1.jpeg" data-caption="Cash Club - Page 1" data-alt="Cash Club storyboard page 1">Page 1</button>
+              <button type="button" data-src="images/storyboard-cash-club-2.jpeg" data-caption="Cash Club - Page 2" data-alt="Cash Club storyboard page 2">Page 2</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="storyboard-project">
+          <div class="project-heading">
+            <h3>How to Make a Friend</h3>
+            <p>Storyboard page for How to Make a Friend, showing shot planning, movement, and visual direction for the project.</p>
+          </div>
+          <div class="storyboard-viewer" data-storyboard-viewer>
+            <div class="storyboard-stage single-page">
+              <div class="storyboard-open-link">
+                <img class="storyboard-viewer-image" src="images/storyboard-fright-club-1.webp" alt="How to Make a Friend storyboard page 1" />
+              </div>
+            </div>
+            <div class="storyboard-toolbar">
+              <p class="storyboard-caption">How to Make a Friend - Page 1</p>
+              <p class="storyboard-count">1 / 1</p>
+            </div>
+            <div class="storyboard-pages">
+              <button class="active" type="button" data-src="images/storyboard-fright-club-1.webp" data-caption="How to Make a Friend - Page 1" data-alt="How to Make a Friend storyboard page 1">Page 1</button>
+            </div>
           </div>
         </article>
       </div>
@@ -115,16 +150,22 @@
       <p class="section-description">Screenplay pages, dialogue drafts, narration scripts, and treatment notes.</p>
       <div class="script-grid">
         <article class="resource-card script-card">
-          <p class="card-label">Script PDF</p>
-          <h3>Simple Process</h3>
+          <h3>Flight Club</h3>
           <p>A script sample showing planning, dialogue, structure, and story development for a video project.</p>
           <div class="pdf-viewer">
-            <iframe src="documents/script-simple-process.pdf#toolbar=0" title="Simple Process script preview"></iframe>
+            <iframe src="documents/script-simple-process.pdf#toolbar=0" title="Flight Club script preview"></iframe>
           </div>
           <a class="button secondary" href="documents/script-simple-process.pdf" target="_blank">Open Script</a>
         </article>
         <article class="resource-card script-card">
-          <p class="card-label">Script PDF</p>
+          <h3>Fright Club</h3>
+          <p>A script sample focused on suspense, scene planning, and building a clear story through dialogue and action.</p>
+          <div class="pdf-viewer">
+            <iframe src="documents/script-fright-club.pdf#toolbar=0" title="Fright Club script preview"></iframe>
+          </div>
+          <a class="button secondary" href="documents/script-fright-club.pdf" target="_blank">Open Script</a>
+        </article>
+        <article class="resource-card script-card">
           <h3>How to Make a Friend</h3>
           <p>A script sample focused on scene flow, character interaction, and creative storytelling.</p>
           <div class="pdf-viewer">
