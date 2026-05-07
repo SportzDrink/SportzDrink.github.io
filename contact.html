@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact | Shivansh Negi</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+</head>
+<body>
+  <header class="site-header">
+    <nav class="navbar" aria-label="Main navigation">
+      <a class="brand" href="index.html">Shivansh Negi</a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="navLinks">
+        <span></span>
+        <span></span>
+        <span></span>
+        <span class="sr-only">Menu</span>
+      </button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About Me</a></li>
+        <li><a href="gallery.html">Video/Photo Galleries</a></li>
+        <li><a href="resume.html">Resume & Job Application</a></li>
+        <li><a class="active" href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="page-intro">
+      <p class="eyebrow">Contact</p>
+      <h1>Professional contact information using privacy-safe sample details.</h1>
+    </section>
+
+    <section class="contact-layout">
+      <div class="contact-card">
+        <h2>Portfolio Contact</h2>
+        <p>This page uses fake contact information for privacy while keeping the portfolio professional and hire-ready.</p>
+        <div class="contact-list">
+          <p><strong>Email:</strong> studentportfolio@email.com</p>
+          <p><strong>Phone:</strong> (555) 123-4567</p>
+          <p><strong>Location:</strong> Fremont, CA</p>
+          <p><strong>Instagram:</strong> @student_video_portfolio</p>
+        </div>
+      </div>
+
+      <form class="contact-form">
+        <!-- This static form is for design only. Connect it to a form service if your teacher requires submissions. -->
+        <label for="name">Name</label>
+        <input id="name" name="name" type="text" placeholder="Your name" />
+
+        <label for="email">Email</label>
+        <input id="email" name="email" type="email" placeholder="your.email@example.com" />
+
+        <label for="message">Message</label>
+        <textarea id="message" name="message" rows="6" placeholder="Write a short message"></textarea>
+
+        <button class="button primary" type="button">Sample Send Button</button>
+      </form>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>&copy; 2026 Shivansh Negi. Digital Video Arts portfolio.</p>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
